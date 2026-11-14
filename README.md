@@ -72,11 +72,13 @@ are kept as the research trail, not as the reported result; each now carries a
 **Reproducibility note.** Ties in the agent's ranking follow Python's string-hash
 order, so a run repeats exactly only under a fixed `PYTHONHASHSEED`. The likely
 source is the iteration over the observed-token set in
-`ContestState.query_tokens`, which feeds float sums in `rank()`. Rerun on
-2026-11-03 under seeds 0 and 3, the Public and holdout rows came out identical
-to the table; a few Random-800 sessions ended at a different rank (see above).
-Making the order deterministic would change the frozen configuration, so it is
-left as an open issue rather than patched here.
+`ContestState.query_tokens`, which feeds float sums in `rank()`. In the
+Random-800 reruns of 2026-11-03 under seeds 0 and 3 (see above), a few sessions
+ended at a different rank, and one or two moved into or out of the top 10, in
+both arms alike. The Public and holdout rows rest on their committed result
+files; no seeded rerun of those two sets is committed. Making the order
+deterministic would change the frozen configuration, so it is left as an open
+issue rather than patched here.
 
 Every number above was produced with `usage = 0 prompt tokens, 0 completion tokens`.
 The public-set score is **not** a prediction for the organizer's private 800 sessions;
