@@ -356,9 +356,8 @@ before using or redistributing the data.
 
 ## License
 
-No license has been chosen for this team repository yet, so default copyright
-applies to the team's code; picking one needs every team member's agreement.
-Files that came with the organizer's participant kit (among them
+No license has been chosen for this repository yet, so default copyright applies
+to the code. Files that came with the organizer's participant kit (among them
 `evaluator/local_evaluator.py`, `docs/competition_specification.md`,
 `docs/submission_rules.md`, `docs/agent_api_contract.json`,
 `docs/evaluation_config.json`, `docs/baseline_results.json` and
